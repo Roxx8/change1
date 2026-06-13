@@ -102,3 +102,11 @@ dist
 
 # TernJS port file
 .tern-port
+
+# youtube_bot: downloaded media, runtime logs, and Python artifacts
+youtube_bot/downloads/*
+!youtube_bot/downloads/.gitkeep
+youtube_bot/*.log
+youtube_bot/venv/
+youtube_bot/__pycache__/
+youtube_bot/*.pyc
